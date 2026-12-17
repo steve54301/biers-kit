@@ -2,7 +2,7 @@ biers - Walloon (Feller) -> Kelly Biers spelling, one C program for Linux and Wi
 =====================================================================================
 Contents
   biers.c          the program (same source for both platforms)
-  gp-wa.l          Philippe Boula de Mareuil's flex rules (compiled into the program)
+  gp-wa.l          Philippe Boula de Mareuil's flex IPA rules (compiled into the program)
   biers_spelling.py + flexwa2biers.py  supply the Wisconsin rule patch to build.py (also the Python tool)
   build.py, Makefile
   prebuilt/        biers (Linux x86-64), biers-x64.exe, biers-x86.exe (static, no install needed)
